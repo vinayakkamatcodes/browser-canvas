@@ -14,7 +14,7 @@ A lightweight Manifest V3 browser extension for Brave and Chromium browsers for 
 
 ## Screenshot
 
-![Link Canvas floating canvas and sticky notes](assets\img1.png)
+![Link Canvas floating canvas and sticky notes](assets/img1.png)
 
 
-![Link Canvas floating canvas and sticky notes](assets\img2.png)
+![Link Canvas floating canvas and sticky notes](assets/img2.png)
