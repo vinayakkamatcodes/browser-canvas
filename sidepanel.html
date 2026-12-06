@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Link Canvas</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <div>
+        <h1>Link Canvas</h1>
+        <p class="subtitle">Click any tile to copy URL</p>
+      </div>
+    </div>
+    <button id="toggle-form-btn" class="btn-primary" type="button">+ New</button>
+  </header>
+
+  <div class="toolbar">
+    <input id="search-input" class="search-input" type="search" placeholder="Filter links..." aria-label="Filter links" />
+  </div>
+
+  <form id="link-form" class="link-form hidden">
+    <div class="form-header">
+      <span id="form-title">Add Link</span>
+      <button id="cancel-form-btn" type="button" class="icon-btn" title="Close">✕</button>
+    </div>
+    <input id="label-input" type="text" placeholder="Label (e.g. LinkedIn, Portfolio)" required />
+    <input id="url-input" type="url" placeholder="https://..." required />
+    <div class="form-actions">
+      <button type="submit" id="save-btn" class="btn-primary full-width">Save Link</button>
+    </div>
+  </form>
+
+  <main id="canvas-grid" class="grid" aria-live="polite"></main>
+
+  <div id="empty-state" class="empty-state hidden">
+    No matching links. Click <strong>+ New</strong> to add one.
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
